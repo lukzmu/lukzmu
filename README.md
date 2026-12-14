@@ -1,29 +1,15 @@
-```python
-from corporate import Company, Role
-from world.humanity import Person
+## $ whoami
 
+Python engineer, data builder, infrastructure tinkerer.
 
-class ComputerEngineer:
-    """Sith Academy dropout, had to learn to code. Still waiting for the sequel."""
+Building software since 2010. Focused on python, data platforms, linux and cloud architecture. Known to design systems, automate everything, and spend unreasonable time refining developer configurations. Now also with AI.
 
-    def __init__(self) -> None:
-        self._person = Person(
-            name="Lukasz Zmudzinski",
-            current_job=Company(
-                name="STX Next",
-                roles=(
-                    Role.DATA_ENGINEER,
-                    Role.COMMUNITY_COORDINATOR,
-                    Role.TECHNICAL_RECRUITER,
-                ),
-            ),
-            contact={
-                "website": "https://zmudzinski.me",
-                "github": "https://github.com/lukzmu",
-                "linkedin": "https://www.linkedin.com/in/lukzmu",
-            },
-        )
+## $ cat /proc/identity
 
-    def hello_there(self) -> str:
-        return f"General {self._person.name}. You are a bold one!"
-```
+Husband, father, Warcraft veteran, Star Wars enthusiast.
+
+## $ grep -i contact ~/.profile
+
+- https://zmudzinski.me
+- https://github.com/lukzmu
+- https://linkedin.com/in/lukzmu
